@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Latens Mainnet Beta public sync node (I2P first, Tor second)
+4axdwuu6jm4owkesaewhbtp3uv4qiqnajdxwg3ruukvfn2gumtmq.b32.i2p:9735
+g53uh4h22bwua6oateqmg4rijudjy3dii62hzpktfno2rfqt6f464tad.onion:9735
